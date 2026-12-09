@@ -44,7 +44,7 @@ EOT
         v.settings.logging_level == null || (contains(["OFF", "ERROR", "INFO"], v.settings.logging_level))
       )
     ])
-    error_message = "must be one of: OFF, ERROR, INFO"
+    error_message = "must be one of: \"OFF\", \"ERROR\", \"INFO\""
   }
   # Note: 1 additional provider-side validator is enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
